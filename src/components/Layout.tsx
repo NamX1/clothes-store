@@ -1,6 +1,6 @@
 // src/components/Layout.tsx
-import { Link, Outlet } from 'react-router-dom';
-import { ShoppingBag, X, Menu, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ShoppingBag, X, Sparkles } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 export const Navbar = () => {
@@ -68,7 +68,7 @@ export const CartDrawer = () => {
   if (!isCartOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[60] flex justify-end">
+    <div className="fixed inset-0 z-60 flex justify-end">
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/20 backdrop-blur-sm" onClick={() => setIsCartOpen(false)} />
       
@@ -83,7 +83,7 @@ export const CartDrawer = () => {
           {cart.length === 0 ? (
             <p className="text-center text-slate-400 mt-10">Cart is empty.</p>
           ) : (
-            cart.map((item, idx) => (
+            cart.map((item) => (
               <div key={`${item.id}-${item.size}`} className="flex gap-4">
                 <img src={item.image} alt={item.name} className="w-20 h-24 object-cover rounded-md bg-slate-100" />
                 <div className="flex-1">

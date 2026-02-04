@@ -128,14 +128,14 @@ export default function Catalog() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
           {filteredProducts.map(product => (
             <Link key={product.id} to={`/product/${product.id}`} className="group block">
-              <div className="relative overflow-hidden rounded-2xl bg-slate-100 aspect-[3/4] mb-4">
+              <div className="relative overflow-hidden rounded-2xl bg-slate-100 aspect-3/4 mb-4">
                 <img 
                   src={product.image} 
                   alt={product.name} 
                   className="w-full h-full object-cover group-hover:scale-105 transition duration-500 ease-out" 
                 />
                 {!product.isFeatured && (
-                   <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex justify-end">
+                   <div className="absolute bottom-0 left-0 right-0 p-4 bg-linear-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex justify-end">
                       <div className="bg-white/90 backdrop-blur p-2 rounded-full shadow-lg">
                         <span className="text-xs font-bold px-2 text-slate-900">View</span>
                       </div>

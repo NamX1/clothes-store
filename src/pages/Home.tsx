@@ -44,7 +44,7 @@ export default function Home() {
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
           {featured.map(product => (
             <Link key={product.id} to={`/product/${product.id}`} className="group block">
-              <div className="relative overflow-hidden rounded-xl bg-slate-200 aspect-[3/4] mb-4">
+              <div className="relative overflow-hidden rounded-xl bg-slate-200 aspect-3/4 mb-4">
                 <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-110 transition duration-700 ease-in-out" />
                 {/* Badge Featured */}
                  <div className="absolute top-3 left-3 bg-white/90 backdrop-blur text-slate-900 text-xs font-bold px-3 py-1 rounded-full">
