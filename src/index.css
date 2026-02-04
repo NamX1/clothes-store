@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* --- Tambahin ini di bawah --- */
+
+/* Utility buat ngumpetin scrollbar tapi tetep bisa di-scroll */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* Buat Internet Explorer & Edge */
+    scrollbar-width: none;  /* Buat Firefox */
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;  /* Buat Chrome, Safari, & Opera */
+  }
+}
